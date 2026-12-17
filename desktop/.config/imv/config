@@ -1,0 +1,12 @@
+# imv in the desktop's theme: black, greys, JetBrains Mono.
+# The overlay (toggle with d) is a status line at the bottom, like the bar.
+[options]
+background = 000000
+overlay_font = JetBrains Mono:11
+overlay_text_color = d0d0d0
+overlay_text_alpha = ff
+overlay_background_color = 000000
+overlay_background_alpha = e6
+overlay_position_bottom = true
+overlay_text = $imv_current_index/$imv_file_count  ${imv_width}×${imv_height}  ${imv_scale}%  $(basename "$imv_current_file")
+title_text = imv · $(basename "$imv_current_file")

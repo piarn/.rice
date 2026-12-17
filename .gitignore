@@ -1,7 +1,0 @@
-__pycache__
-
-# Per machine: which screen layout is active, and the sway output config
-# apply-layout renders from it (seeded from layouts/laptop.conf by
-# install.sh on a fresh clone).
-/layouts/current
-/sway/outputs.conf

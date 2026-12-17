@@ -1,0 +1,15 @@
+# black and grays, the focused panel and the selected line in the accent
+gui:
+  theme:
+    activeBorderColor: ["#9370db", bold]
+    inactiveBorderColor: ["#333333"]
+    searchingActiveBorderColor: ["#9370db", bold]
+    optionsTextColor: ["#8a8a8a"]
+    selectedLineBgColor: ["#2c2242"]
+    inactiveViewSelectedLineBgColor: ["#1a1a1a"]
+    cherryPickedCommitFgColor: ["#000000"]
+    cherryPickedCommitBgColor: ["#9370db"]
+    markedBaseCommitFgColor: ["#000000"]
+    markedBaseCommitBgColor: ["#8a8a8a"]
+    unstagedChangesColor: ["#f38ba8"]
+    defaultFgColor: ["#d0d0d0"]

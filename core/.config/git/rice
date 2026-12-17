@@ -1,0 +1,3 @@
+# delta highlights code like bat
+[delta]
+    syntax-theme = Catppuccin Mocha

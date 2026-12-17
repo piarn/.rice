@@ -1,0 +1,69 @@
+/* The lock screen in the greeter's style (greeter/gtkgreet.css): the stars on
+   black, the clock, and a bordered box with "Password:" and its field. Its
+   widgets: window (one per monitor, .focused on the active one), #clock-label,
+   #date-label, #input-label, #input-field, #unlock-button, #error-label,
+   #warning-label. No keyboard layout anywhere. */
+* {
+    font-family: "JetBrains Mono", monospace;
+    color: #d0d0d0;
+    text-shadow: none;
+    box-shadow: none;
+    -gtk-icon-shadow: none;
+    border-radius: 0;
+}
+window {
+    background-color: #000000;
+    /* relative to this file's link, ~/.config/gtklock/ */
+    background-image: url("../sway/wallpaper.png");
+    background-size: cover;
+    background-position: center;
+}
+#clock-label {
+    color: #e8e8e8;
+    font-size: 32px;
+}
+#date-label {
+    color: #707070;
+}
+#window-box > revealer > grid {
+    background-color: rgba(0, 0, 0, 0.9);
+    border: 1px solid #333333;
+    padding: 40px;
+}
+#input-label {
+    color: #a8a8a8;
+}
+entry {
+    background-color: #000000;
+    background-image: none;
+    color: #ffffff;
+    caret-color: #ffffff;
+    border: 1px solid #333333;
+    padding: 6px 10px;
+}
+entry:focus {
+    border-color: #9370db;
+}
+/* the show-password eye: not drawn */
+#input-field image {
+    color: transparent;
+    -gtk-icon-transform: scale(0);
+}
+button {
+    background-color: #1a1a1a;
+    background-image: none;
+    border: 1px solid #333333;
+}
+button.suggested-action {
+    background-color: #9370db;
+    border-color: #9370db;
+}
+button.suggested-action label {
+    color: #000000;
+}
+#error-label {
+    color: #ffffff;
+}
+#warning-label {
+    color: #a8a8a8;
+}

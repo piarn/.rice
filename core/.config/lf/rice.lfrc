@@ -1,0 +1,7 @@
+# lf's look: grays, the selection in the accent. Sourced by the dots' lfrc.
+set promptfmt "\033[37m%d\033[0m\033[1m%f\033[0m"
+set borderfmt "\033[90m"
+# the selected file in the desktop's accent (#9370db), black text
+set cursoractivefmt "\033[30;48;2;147;112;219m"
+# the folder it sits in, in the panes to the left: gray, not reversed
+set cursorparentfmt "\033[48;2;51;51;51m"

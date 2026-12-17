@@ -1,5 +1,0 @@
-# Flathub apps install.sh installs (system-wide, one app id per line).
-# Skipped when already installed, so re-running install.sh is cheap. Kept
-# to the GUI apps there's no terminal replacement for.
-org.mozilla.firefox
-org.prismlauncher.PrismLauncher
